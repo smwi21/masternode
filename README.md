@@ -1,6 +1,6 @@
 # OKX Pre-Market 预上市交易全攻略（含 Binance / Gate.io / MEXC / XT 对比）
 
-> **写作风格：步骤式实操指南（Instructional）**
+
 
 ## 一、先给出可落地的解决方案（TL;DR）
 
